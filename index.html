@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meet the Ehyaa Team · TAQNYA 2026 Tripoli</title>
+  <meta name="description" content="Meet the team behind Ehyaa, Libya's digital blood-donation platform. Software Engineering graduates of the University of Tripoli, exhibiting at TAQNYA 2026.">
+  <meta name="theme-color" content="#08050f">
+  <meta property="og:title" content="Meet the Ehyaa Team · TAQNYA 2026">
+  <meta property="og:description" content="Software Engineering graduates from the University of Tripoli, the team behind Ehyaa.">
+  <meta property="og:image" content="assets/team.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c3aed'/%3E%3Cstop offset='.5' stop-color='%23ec4899'/%3E%3Cstop offset='1' stop-color='%23be123c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M4 40c10-14 18-14 28 0s18 14 28 0v20H4z' fill='url(%23g)'/%3E%3Cpath d='M4 26c10-14 18-14 28 0s18 14 28 0' fill='none' stroke='url(%23g)' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/team.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Animated colour background: blobs + flowing waves (colours change while scrolling, see main.js) -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__blob bg__blob--1"></div>
+    <div class="bg__blob bg__blob--2"></div>
+    <div class="bg__blob bg__blob--3"></div>
+    <div class="bg__blob bg__blob--4"></div>
+
+    <svg class="bg__waves" viewBox="0 0 2880 400" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="wg1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="s-a"/><stop offset=".5" class="s-c"/><stop offset="1" class="s-a"/>
+        </linearGradient>
+        <linearGradient id="wg2" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="s-b"/><stop offset=".5" class="s-a"/><stop offset="1" class="s-b"/>
+        </linearGradient>
+        <linearGradient id="wg3" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="s-c"/><stop offset=".5" class="s-b"/><stop offset="1" class="s-c"/>
+        </linearGradient>
+      </defs>
+      <g class="wave wave--1"><path fill="url(#wg1)" d="M0 210 C240 120 480 120 720 210 C960 300 1200 300 1440 210 C1680 120 1920 120 2160 210 C2400 300 2640 300 2880 210 V400 H0Z"/></g>
+      <g class="wave wave--2"><path fill="url(#wg2)" d="M0 260 C360 180 540 180 720 250 C900 320 1080 340 1440 260 C1800 180 1980 180 2160 250 C2340 320 2520 340 2880 260 V400 H0Z"/></g>
+      <g class="wave wave--3"><path fill="url(#wg3)" d="M0 320 C180 280 540 280 720 320 C900 360 1260 360 1440 320 C1620 280 1980 280 2160 320 C2340 360 2700 360 2880 320 V400 H0Z"/></g>
+    </svg>
+    <div class="bg__grain"></div>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <p class="hero__meta load-in" style="--d:.05s">
+        <span>TAQNYA 2026</span>
+        <span class="hero__rule"></span>
+        <span>Tripoli International Fair</span>
+      </p>
+
+      <h1 class="hero__title" aria-label="Get to know our team">
+        <span class="line"><span class="word" style="--d:.15s">Get</span> <span class="word" style="--d:.22s">to</span> <span class="word" style="--d:.29s">know</span></span>
+        <span class="line"><span class="word" style="--d:.38s">our</span> <span class="word" style="--d:.46s">team.</span></span>
+      </h1>
+      <p class="hero__ar load-in" lang="ar" dir="rtl" style="--d:.6s">تعرّف على فريقنا</p>
+
+      <figure class="hero__photo load-in" style="--d:.5s" id="heroPhoto">
+        <img src="assets/team.jpg" width="1024" height="768"
+             alt="The Ehyaa team presenting their graduation project at the University of Tripoli">
+      </figure>
+
+      <!-- Under the group photo: where we graduated + project in two lines -->
+      <div class="about">
+        <div class="about__item reveal">
+          <h2 class="label">Graduated from</h2>
+          <p class="about__lead">University of Tripoli</p>
+          <p class="about__text">Faculty of Information Technology<br>Software Engineering &middot; Class of 2026</p>
+        </div>
+
+        <div class="about__item reveal" style="--d:.12s">
+          <h2 class="label">Our project</h2>
+          <p class="about__lead">Ehyaa <span lang="ar" class="ar-inline">إحياء</span></p>
+          <p class="about__text about__text--wide">Libya's national digital blood-donation platform.<br>
+            A web &amp; mobile app that alerts the nearest matching donors in real time.</p>
+          <a class="text-link" id="ehyaaLink" href="https://abdoshebani.github.io/ehyaa/" target="_blank" rel="noopener">
+            Explore Ehyaa <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#team" aria-label="Scroll to the team">
+        <span>Meet us</span><i></i>
+      </a>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="team" id="team">
+      <header class="team__head reveal">
+        <h2 class="section-title">The people<br>behind Ehyaa.</h2>
+        <p class="team__sub">Three software engineers, one mission: make every blood donation in Libya count.</p>
+      </header>
+
+      <!--
+        EDIT LINKS HERE.
+        Any link left as href="" is hidden automatically, so just paste the real URL
+        between the quotes to make it appear.
+      -->
+
+      <!-- Member 1 -->
+      <article class="member" id="member-abdulraouf">
+        <div class="member__media reveal-side">
+          <div class="member__photo" data-parallax="0.08" data-initials="AB">
+            <img src="assets/abdulraouf.jpg" width="900" height="900" loading="lazy"
+                 alt="Abdulraouf Benoun"
+                 onerror="this.parentElement.classList.add('is-empty');this.remove();">
+          </div>
+        </div>
+        <div class="member__info reveal" style="--d:.1s">
+          <span class="member__num">01</span>
+          <h3 class="member__name">Abdulraouf Benoun</h3>
+          <p class="member__ar" lang="ar" dir="rtl">عبد الرؤوف خالد بن عون</p>
+          <p class="member__role">Software Engineer</p>
+          <ul class="links">
+            <li><a id="abdulraouf-linkedin" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+            <li><a id="abdulraouf-email" href="mailto:ab.benoun@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>ab.benoun@gmail.com</span></a></li>
+            <li><a id="abdulraouf-facebook" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+            <li><a id="abdulraouf-github" href="https://github.com/ben-oun" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Member 2 -->
+      <article class="member" id="member-naseem">
+        <div class="member__media reveal-side">
+          <div class="member__photo" data-parallax="0.08" data-initials="NE">
+            <img src="assets/naseem.jpg" width="900" height="893" loading="lazy" alt="Naseem El-Waer">
+          </div>
+        </div>
+        <div class="member__info reveal" style="--d:.1s">
+          <span class="member__num">02</span>
+          <h3 class="member__name">Naseem El-Waer</h3>
+          <p class="member__ar" lang="ar" dir="rtl">نسيم أمير الواعر</p>
+          <p class="member__role">Software Engineer</p>
+          <ul class="links">
+            <li><a id="naseem-linkedin" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+            <li><a id="naseem-email" href="mailto:naseemel371@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>naseemel371@gmail.com</span></a></li>
+            <li><a id="naseem-facebook" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+            <li><a id="naseem-github" href="https://github.com/NaseemElWaeer" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Member 3 -->
+      <article class="member" id="member-abdulrahman">
+        <div class="member__media reveal-side">
+          <div class="member__photo" data-parallax="0.08" data-initials="AS">
+            <img src="assets/abdulrahman.jpg" width="900" height="900" loading="lazy" alt="Abdulrahman Shebani">
+          </div>
+        </div>
+        <div class="member__info reveal" style="--d:.1s">
+          <span class="member__num">03</span>
+          <h3 class="member__name">Abdulrahman Shebani</h3>
+          <p class="member__ar" lang="ar" dir="rtl">عبد الرحمن عبد الحفيظ الشيباني</p>
+          <p class="member__role">Software Engineer</p>
+          <ul class="links">
+            <li><a id="abdulrahman-linkedin" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+            <li><a id="abdulrahman-email" href="mailto:Abdulrahmanshebani04@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg><span>Abdulrahmanshebani04@gmail.com</span></a></li>
+            <li><a id="abdulrahman-facebook" href="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a></li>
+            <li><a id="abdulrahman-github" href="https://github.com/abdoshebani" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <p class="footer__big reveal">Come say hello<br>at our booth.</p>
+      <p class="footer__meta reveal" style="--d:.1s">
+        Supervised by Dr. Abdulmonem Omar Al-Aswad<span class="dot">&middot;</span>University of Tripoli
+      </p>
+      <div class="footer__bottom">
+        <span>TAQNYA 2026 &middot; 14–19 December &middot; Tripoli International Fair</span>
+        <a href="#top" id="backToTop" class="text-link">Back to top
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.8-1.7-2.8-1.71 0-1.97 1.33-1.97 2.7V21h-4z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46H16.6V4.46A21 21 0 0 0 14.3 4.3c-2.3 0-3.8 1.4-3.8 3.96v2.24H8v3h2.5V21z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.5 9.5 0 0 0-3 18.52c.48.09.65-.2.65-.46v-1.7c-2.65.58-3.2-1.13-3.2-1.13-.44-1.1-1.06-1.4-1.06-1.4-.87-.6.06-.58.06-.58.96.07 1.46.98 1.46.98.85 1.46 2.24 1.04 2.78.8.09-.62.33-1.04.6-1.28-2.11-.24-4.33-1.06-4.33-4.7 0-1.04.37-1.89.98-2.55-.1-.24-.42-1.21.09-2.53 0 0 .8-.26 2.62.97a9.1 9.1 0 0 1 4.77 0c1.82-1.23 2.62-.97 2.62-.97.52 1.32.19 2.29.1 2.53.6.66.97 1.51.97 2.55 0 3.65-2.22 4.45-4.34 4.69.34.3.65.88.65 1.78v2.64c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.5z"/></symbol>
+  </svg>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
