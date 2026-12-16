@@ -13,7 +13,7 @@ Open any file on github.com, tap the ✏️ pencil, edit, then **Commit changes*
 | What to change | Where |
 |---|---|
 | LinkedIn / Facebook links | `index.html`: find `href=""` next to each person and paste the URL between the quotes. Empty links stay hidden. |
-| Abdulraouf's photo | Upload a square photo named `abdulraouf.jpg` into `assets/`. Until then the page shows his initials. |
+| Team photos | Replace any image inside `assets/` (`team.jpg`, `abdulraouf.jpg`, `naseem.jpg`, `abdulrahman.jpg`). |
 | Text (graduation, project) | `index.html`, in the `about` section |
 | Colours that change while scrolling | `main.js` → `STOPS` |
 
